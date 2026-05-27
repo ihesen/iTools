@@ -1,0 +1,138 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "工具合集",
+				"navigationBarBackgroundColor": "#fff8e8"
+			}
+		},
+		{
+			"path": "pages/format/index",
+			"style": {
+				"navigationBarTitleText": "格式互转",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/format-preview/index",
+			"style": {
+				"navigationBarTitleText": "转换完成"
+			}
+		},
+		{
+			"path": "pages/format-history/index",
+			"style": {
+				"navigationBarTitleText": "历史记录"
+			}
+		},
+		{
+			"path": "pages/compress/compress",
+			"style": {
+				"navigationBarTitleText": "图片压缩",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/resize/resize",
+			"style": {
+				"navigationBarTitleText": "尺寸修改",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/convert/convert",
+			"style": {
+				"navigationBarTitleText": "格式转换",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/stitch/stitch",
+			"style": {
+				"navigationBarTitleText": "图片拼接",
+				"navigationStyle": "custom",
+				"disableScroll": true
+			}
+		}
+	],
+	"subPackages": [
+		{
+			"root": "subpackage/convert",
+			"pages": [
+				{
+					"path": "image-to-pdf/index",
+					"style": {
+						"navigationBarTitleText": "图片转PDF"
+					}
+				},
+				{
+					"path": "pdf-to-image/index",
+					"style": {
+						"navigationBarTitleText": "PDF转图片"
+					}
+				},
+				{
+					"path": "word-to-pdf/index",
+					"style": {
+						"navigationBarTitleText": "Word转PDF"
+					}
+				}
+			]
+		}
+	],
+	"preloadRule": {
+		"pages/format/index": {
+			"network": "all",
+			"packages": ["subpackage/convert"]
+		}
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "工具合集",
+		"navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#f5f6f8"
+	},
+	"tabBar": {
+		"color": "#999999",
+		"selectedColor": "#07c160",
+		"backgroundColor": "#ffffff",
+		"borderStyle": "black",
+		"list": [
+			{
+				"pagePath": "pages/compress/compress",
+				"text": "压缩",
+				"iconPath": "static/tab/compress.png",
+				"selectedIconPath": "static/tab/compress-active.png"
+			},
+			{
+				"pagePath": "pages/resize/resize",
+				"text": "尺寸",
+				"iconPath": "static/tab/resize.png",
+				"selectedIconPath": "static/tab/resize-active.png"
+			},
+			{
+				"pagePath": "pages/convert/convert",
+				"text": "格式",
+				"iconPath": "static/tab/convert.png",
+				"selectedIconPath": "static/tab/convert-active.png"
+			},
+			{
+				"pagePath": "pages/stitch/stitch",
+				"text": "拼接",
+				"iconPath": "static/tab/stitch.png",
+				"selectedIconPath": "static/tab/stitch-active.png"
+			}
+		]
+	},
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+			"^GuideModal$": "@/components/GuideModal.vue",
+			"^PrivacyTip$": "@/components/PrivacyTip.vue",
+			"^LoadingOverlay$": "@/components/LoadingOverlay.vue",
+			"^BannerAd$": "@/components/BannerAd.vue"
+		}
+	},
+	"uniIdRouter": {}
+}
